@@ -1,0 +1,6 @@
+{
+  "name": "CineLink",
+  "description": "Màn hình phụ (field monitor) chuyên nghiệp cho máy ảnh qua Wi-Fi và USB/UVC với đầy đủ công cụ LUT, Peaking, False Color, Zebra, Waveform, Histogram, Vectorscope và cơ chế tự kết nối lại ổn định cao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

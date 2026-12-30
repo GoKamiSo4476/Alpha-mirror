@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sony Corporation (0x054C = 1356) — All Alpha, FX, ZV cameras in PC Remote / UVC -->
+    <usb-device vendor-id="1356" />
+    <!-- UVC Video Class (HDMI Capture Cards & USB Streaming cameras) -->
+    <usb-device class="14" />
+    <!-- Still Image / PTP / MTP Cameras (Sony, Canon, Nikon, Fujifilm, Panasonic) -->
+    <usb-device class="6" />
+    <!-- Miscellaneous / IAD composite video capture devices -->
+    <usb-device class="239" subclass="2" />
+</resources>

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">CineLink</string>
+    <string name="nav_monitor">Giám sát</string>
+    <string name="nav_connect">Kết nối</string>
+    <string name="nav_tools">Màu &amp; Công cụ</string>
+    <string name="nav_stability">Ổn định</string>
+    <string name="status_disconnected">Chưa kết nối</string>
+    <string name="status_connecting">Đang kết nối...</string>
+    <string name="status_connected">Đã kết nối</string>
+    <string name="status_reconnecting">Tự kết nối lại...</string>
+    <string name="status_calibration">Chế độ hiệu chuẩn</string>
+    <string name="cd_camera_preview">Khung hình giám sát trực tiếp</string>
+    <string name="cd_toggle_fullscreen">Ẩn hoặc hiện giao diện điều khiển</string>
+    <string name="cd_lock_screen">Khóa cảm ứng màn hình</string>
+    <string name="cd_capture_snapshot">Chụp lưu khung hình</string>
+    <string name="cd_record_toggle">Bắt đầu hoặc dừng quay</string>
+    <string name="cd_switch_camera">Chuyển đổi ống kính camera</string>
+    <string name="cd_add_profile">Thêm cấu hình máy ảnh</string>
+    <string name="cd_delete_profile">Xóa cấu hình máy ảnh</string>
+    <string name="cd_edit_profile">Chỉnh sửa cấu hình máy ảnh</string>
+    <string name="cd_refresh_usb">Quét lại thiết bị USB</string>
+    <string name="cd_import_lut">Nhập tệp LUT .cube</string>
+    <string name="cd_pick_ghost">Chọn ảnh tham chiếu mờ</string>
+    <string name="cd_clear_logs">Xóa nhật ký kết nối</string>
+    <string name="error_no_camera_permission">Cần quyền Camera để xem nguồn CameraX hoặc UVC trực tiếp.</string>
+    <string name="grant_permission">Cấp quyền Camera</string>
+    <string name="msg_snapshot_saved">Đã lưu ảnh giám sát</string>
+    <string name="msg_lut_imported">Đã nhập LUT thành công</string>
+    <string name="msg_lut_import_failed">Không thể đọc tệp .cube</string>
+</resources>
